@@ -1,0 +1,6 @@
+{
+  "name": "Academic Faculty Portfolio",
+  "description": "A modern, editable single-page faculty portfolio website for university professors featuring royal blue editorial styling, publications archive, timeline, gallery, and live content editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
